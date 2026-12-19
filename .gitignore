@@ -1,0 +1,22 @@
+# Pliki wykonywalne i obiektowe
+*.o
+*.out
+*.x
+bin/
+build/
+
+# Logi symulacji pliki tymczasowe
+*.log
+logs/
+*.tmp
+*.swp
+*~
+
+# Klucze ftok
+*.key
+*.fifo
+
+# Edytory i system
+.vscode/
+.idea/
+.DS_Store
