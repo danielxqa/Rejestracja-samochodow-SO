@@ -3,10 +3,13 @@
 #include <sys/wait.h>
 #include <errno.h>
 #include "common.h"
+#include "logger.h"
 
 int main(void)
 {
     printf("Dyrektor: start symulacji\n");
+    if (zapisz_log("Dyrektor: start symulacji\n") == -1)
+    return 1;
 
     printf("Limit petentow: %d\n",
            MAX_KLIENTOW_BUDYNEK);
@@ -54,6 +57,8 @@ int main(void)
     }
 
     printf("Dyrektor: petent zakonczyl prace\n");
+    if (zapisz_log("Dyrektor: petent zakonczyl prace\n") == -1)
+    return 1;
 
     return 0;
 }
